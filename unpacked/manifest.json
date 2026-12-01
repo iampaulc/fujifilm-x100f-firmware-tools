@@ -1,0 +1,30 @@
+{
+  "model": "X100F",
+  "slug": "x100f",
+  "processor": "Unknown",
+  "file": "FPUPDATE.DAT",
+  "version": "2.18",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "c0d4c31985aaf793e060924fbfdfbd7cf205a27986cda43c1806688e01523f89",
+  "streams": [
+    {
+      "file": "stream_00_0x23025c.bin",
+      "offsetHex": "0x23025c",
+      "wordBits": 32,
+      "baseHex": "0xb51000",
+      "entryHex": "0xcd3438",
+      "gzName": "stream_00_0x23025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x42025c.bin",
+      "offsetHex": "0x42025c",
+      "wordBits": 32,
+      "baseHex": "0x135c000",
+      "entryHex": "0x1362d58",
+      "gzName": "stream_01_0x42025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
